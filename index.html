@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House of Cuisines | Premium Dining</title>
+    <meta
+      name="description"
+      content="House of Cuisines Bathindi, Jammu. Premium multi-cuisine restaurant with direct ordering, WhatsApp contact, and smooth mobile-first experience."
+    />
+    <meta name="theme-color" content="#103d2b" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="site-bg"></div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">
+          <span class="brand-mark">H</span>
+          <span class="brand-copy">
+            <strong>House of Cuisines</strong>
+            <small>Bathindi, Jammu</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="primary-nav">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="top-actions">
+          <a class="chip-action" href="tel:+919419157515">Call</a>
+          <a
+            class="chip-action whatsapp"
+            href="https://wa.me/919419157515?text=Hi%20House%20of%20Cuisines%2C%20I%20want%20to%20place%20an%20order."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp
+          </a>
+          <button class="cart-pill" id="cart-toggle" type="button" aria-label="Open cart">
+            Cart
+            <span id="cart-count">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="home">
+        <section class="hero section reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Premium Multi-Cuisine</p>
+            <h1>Professional dining experience with direct ordering and instant contact.</h1>
+            <p class="hero-text">
+              House of Cuisines blends refined ambiance with Indian, Chinese, Continental, and
+              Wazwan favourites. Browse, add to cart, and place your mock order in a smooth,
+              modern flow.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#menu">Explore Menu</a>
+              <a class="button secondary" href="#contact">Contact Now</a>
+            </div>
+            <div class="hero-stats">
+              <article>
+                <strong>3.9</strong>
+                <span>Google Rating</span>
+              </article>
+              <article>
+                <strong>12+</strong>
+                <span>Public Reviews</span>
+              </article>
+              <article>
+                <strong>4 Cuisines</strong>
+                <span>Indian • Chinese • Continental • Wazwan</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-main-image">
+              <img src="/houseOfCuisines.webp" alt="House of Cuisines restaurant ambiance" />
+            </div>
+            <div class="hero-side-image">
+              <img src="/HOC.webp" alt="House of Cuisines interior detail" />
+            </div>
+          </div>
+        </section>
+
+        <section class="quick-contact section reveal">
+          <article>
+            <h3>Phone</h3>
+            <a href="tel:+919419157515">+91 94191 57515</a>
+          </article>
+          <article>
+            <h3>WhatsApp</h3>
+            <a
+              href="https://wa.me/919419157515?text=Hi%20House%20of%20Cuisines%2C%20I%20want%20to%20place%20an%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat instantly
+            </a>
+          </article>
+          <article>
+            <h3>Address</h3>
+            <a
+              href="https://maps.google.com/?q=House%20Of%20Cuisines%20near%20Safa%20Valley%20Bathindi%20Jammu"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Near Safa Valley, Bathindi, Jammu
+            </a>
+          </article>
+          <article>
+            <h3>Service</h3>
+            <span>Dine-in • Home Delivery • Pickup</span>
+          </article>
+        </section>
+
+        <section class="story section reveal" id="story">
+          <div class="section-head">
+            <p class="eyebrow">About</p>
+            <h2>House of Cuisines in a cleaner, professional digital experience.</h2>
+          </div>
+          <div class="story-grid">
+            <article class="card">
+              <h3>What we fixed</h3>
+              <p>
+                The interface now uses a polished horizontal layout, proper spacing, modern hierarchy,
+                and responsive behavior tuned for both mobile and desktop.
+              </p>
+            </article>
+            <article class="card">
+              <h3>What you get</h3>
+              <p>
+                Direct phone and WhatsApp contact, clear restaurant details, curated menu browsing,
+                cart handling, and a friendly mock checkout flow.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="carousel section reveal" id="gallery">
+          <div class="section-head">
+            <p class="eyebrow">Gallery</p>
+            <h2>Real restaurant visuals from your provided assets.</h2>
+          </div>
+          <div class="carousel-shell">
+            <button class="carousel-btn" id="prev-slide" type="button" aria-label="Previous image">
+              &#10094;
+            </button>
+            <div class="carousel-track" id="carousel-track"></div>
+            <button class="carousel-btn" id="next-slide" type="button" aria-label="Next image">
+              &#10095;
+            </button>
+          </div>
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </section>
+
+        <section class="menu section reveal" id="menu">
+          <div class="section-head">
+            <p class="eyebrow">Menu</p>
+            <h2>Browse categories and add dishes quickly.</h2>
+          </div>
+          <div class="menu-toolbar">
+            <div class="filters" id="category-filters"></div>
+            <label class="search-wrap">
+              <span>Search dishes</span>
+              <input id="dish-search" type="search" placeholder="Try paneer, wazwan, noodles..." />
+            </label>
+          </div>
+          <div class="menu-grid" id="menu-grid"></div>
+        </section>
+
+        <section class="collections section reveal">
+          <div class="section-head">
+            <p class="eyebrow">Chef Collections</p>
+            <h2>Curated highlights for quick decision making.</h2>
+          </div>
+          <div class="collection-grid" id="collection-grid"></div>
+        </section>
+
+        <section class="checkout-banner section reveal">
+          <div class="checkout-copy">
+            <p class="eyebrow">Checkout</p>
+            <h2>Mock payment experience with smooth interactions.</h2>
+            <p>
+              Add your dishes, review totals, and place your demo order with clear feedback and
+              confirmation.
+            </p>
+          </div>
+          <button class="button primary" id="checkout-trigger" type="button">Proceed to Checkout</button>
+        </section>
+
+        <section class="reviews section reveal" id="reviews">
+          <div class="section-head">
+            <p class="eyebrow">Google Reviews</p>
+            <h2>What guests are saying about House of Cuisines.</h2>
+          </div>
+          <div class="reviews-marquee-wrap">
+            <div class="reviews-marquee shimmer" id="reviews-marquee"></div>
+          </div>
+        </section>
+
+        <section class="contact section reveal" id="contact">
+          <div class="section-head">
+            <p class="eyebrow">Contact</p>
+            <h2>Reach House of Cuisines directly.</h2>
+          </div>
+          <div class="contact-grid">
+            <article class="card contact-card">
+              <h3>Call Us</h3>
+              <p><a href="tel:+919419157515">+91 94191 57515</a></p>
+            </article>
+            <article class="card contact-card">
+              <h3>WhatsApp</h3>
+              <p>
+                <a
+                  href="https://wa.me/919419157515?text=Hi%20House%20of%20Cuisines%2C%20I%20want%20to%20place%20an%20order."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Start Chat</a
+                >
+              </p>
+            </article>
+            <article class="card contact-card">
+              <h3>Address</h3>
+              <p>
+                House Of Cuisines, near Safa Valley, Bathindi, Jammu, Jammu and Kashmir 181152
+              </p>
+            </article>
+            <article class="card contact-card">
+              <h3>Google Maps</h3>
+              <p><a href="https://share.google/bqJsDAxofkOQkKJpl" target="_blank" rel="noopener noreferrer">Open Listing</a></p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your Selection</p>
+          <h2>Cart</h2>
+        </div>
+        <button class="icon-btn" id="close-cart" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary">
+        <div><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+        <div><span>Delivery</span><strong>₹60</strong></div>
+        <div><span>Taxes</span><strong id="taxes">₹0</strong></div>
+        <div class="total-row"><span>Total</span><strong id="total">₹0</strong></div>
+        <button class="button primary wide" id="drawer-checkout" type="button">Mock Payment</button>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay" hidden></div>
+
+    <dialog class="checkout-modal" id="checkout-modal">
+      <form class="checkout-form" id="checkout-form">
+        <div class="cart-header">
+          <div>
+            <p class="eyebrow">Secure Demo Flow</p>
+            <h2>Checkout</h2>
+          </div>
+          <button class="icon-btn" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+        </div>
+
+        <div class="form-grid">
+          <label>
+            Full name
+            <input name="name" required placeholder="Guest name" />
+          </label>
+          <label>
+            Phone
+            <input name="phone" required placeholder="Mobile number" />
+          </label>
+          <label class="full">
+            Delivery address
+            <textarea name="address" required placeholder="Enter your address"></textarea>
+          </label>
+          <label>
+            Service type
+            <select name="serviceType" id="service-type">
+              <option value="delivery">Home delivery</option>
+              <option value="pickup">Self pickup</option>
+            </select>
+          </label>
+          <label>
+            Payment method
+            <select name="payment">
+              <option>Card ending in 2408</option>
+              <option>UPI</option>
+              <option>Cash on delivery</option>
+            </select>
+          </label>
+          <label>
+            Occasion
+            <select name="occasion">
+              <option>Dinner</option>
+              <option>Family gathering</option>
+              <option>Date night</option>
+              <option>Celebration</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="checkout-footer">
+          <div class="checkout-total">
+            <span>Payable</span>
+            <strong id="checkout-total">₹0</strong>
+          </div>
+          <button class="button primary" type="submit">Place Order</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog class="success-modal" id="success-modal">
+      <div class="success-shell">
+        <button class="icon-btn success-close" id="close-success" type="button" aria-label="Close success dialog">×</button>
+        <div class="success-badge">
+          <svg viewBox="0 0 52 52" aria-hidden="true">
+            <circle class="success-ring" cx="26" cy="26" r="24"></circle>
+            <path class="success-check" d="M14 27l8 8 16-17"></path>
+          </svg>
+        </div>
+        <h2>Order placed successfully</h2>
+        <p id="success-summary">Your order is confirmed.</p>
+        <div class="success-meta">
+          <article>
+            <span>Order ID</span>
+            <strong id="success-order-id">HOC-0000</strong>
+          </article>
+          <article>
+            <span>ETA</span>
+            <strong id="success-eta">Arriving soon</strong>
+          </article>
+        </div>
+        <button class="button primary wide" id="success-done" type="button">Done</button>
+        <div class="confetti-layer" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </dialog>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/919419157515?text=Hi%20House%20of%20Cuisines%2C%20I%20want%20to%20place%20an%20order."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path
+          d="M19.1 17.5c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2s-.8.9-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-1-2.2-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.8 2.8 4.3 3.9.6.3 1.1.5 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.1-1.3-.1-.2-.3-.2-.6-.4z"
+        ></path>
+        <path
+          d="M16.1 3.3c-6.9 0-12.5 5.6-12.5 12.5 0 2.2.6 4.4 1.7 6.3L3.2 28l6.1-2c1.8 1 3.8 1.6 5.9 1.6h.1c6.9 0 12.5-5.6 12.5-12.5 0-3.3-1.3-6.5-3.7-8.8-2.3-2.4-5.4-3.7-8.8-3.7zm0 22.2c-1.9 0-3.7-.5-5.2-1.5l-.4-.2-3.6 1.2 1.2-3.5-.2-.4c-1-1.6-1.6-3.4-1.6-5.3 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 7 2.9 1.9 1.9 2.9 4.3 2.9 7 0 5.4-4.4 9.8-9.9 9.8z"
+        ></path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
